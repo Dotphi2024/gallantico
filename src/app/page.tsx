@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { RegulatoryStrip } from "@/components/RegulatoryStrip";
 import { AboutSection } from "@/components/AboutSection";
+import { TrackRecordSection } from "@/components/TrackRecordSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import { TeamSection } from "@/components/TeamSection";
 import { ClientsSection } from "@/components/ClientsSection";
@@ -14,8 +14,8 @@ export default function Home() {
       <Navbar />
       <main className="flex-1">
         <Hero />
-        <RegulatoryStrip />
         <AboutSection />
+        <TrackRecordSection />
         <ServicesSection />
         <TeamSection />
         <ClientsSection />
