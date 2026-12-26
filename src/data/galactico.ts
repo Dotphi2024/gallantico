@@ -1,0 +1,287 @@
+export interface NavItem {
+  label: string;
+  href: string;
+  children?: { label: string; href: string }[];
+}
+
+export interface ServiceItem {
+  id: string;
+  title: string;
+  category: string;
+  description: string;
+  href: string;
+  iconName:
+    | "Landmark"
+    | "Scale"
+    | "GitMerge"
+    | "Briefcase"
+    | "ShieldCheck"
+    | "Building2"
+    | "TrendingUp"
+    | "Award"
+    | "FileCheck2";
+}
+
+export interface TeamMember {
+  name: string;
+  role: string;
+  image?: string;
+  initials: string;
+  bio: string;
+}
+
+export const COMPANY_INFO = {
+  name: "Galactico Corporate Services Limited",
+  shortName: "Galactico Corp",
+  alias: "Galactico Capital",
+  tagline: "Limitless Minds",
+  heroQuote: "Money Doesn’t Come Without Care",
+  heroSubQuote:
+    "Finding your next Financial Advisor is as easy as counting from one to five.",
+  registrationBadge: "SEBI Registered Category I Merchant Banker",
+  sebiRegNo: "INM000012519",
+  bseCode: "542802",
+  experienceYears: "15+",
+  introParagraph:
+    "Galactico Corporate Services Limited is a SEBI Registered Category I Merchant Banker, with hands-on experience in the field of Corporate Valuations and Listing and has been promoted mainly with an objective to meet the drastic need of professional advice to SMEs and Startups looking to access growth capital and expand their business horizons. We cater to a diverse clientele of domestic and institutional clients. We have a strong management team with deep experience in the area of issue management, focused on wealth creation in the long run.",
+  guidanceHeadline: "Spend more time in what you do best. Leave the rest to us.",
+  guidanceSubtext:
+    "With over 15 years of experience we'll ensure you always get the best guidance. We're with you every step of the way.",
+  address:
+    "Office No. 68, 6th Floor, Business Bay, Shri Hari Kute Marg, Tidke Colony, Nashik (MH) - 422002",
+  email: "info@galacticocorp.com",
+  phone: "0253-2952456",
+  disclaimer:
+    "The content in this website is provided for informational purposes only. No material should be considered as investment advice directly, indirectly, implicitly, or in any manner whatsoever. Past performance is not an indicator of future performance. Galactico Corporate Services Ltd. accepts no liability whatsoever for any direct or consequential loss or damage arising from any use of any information in this website. The information and content in this website is subject to change without notice.",
+  copyright: "Copyright © Galactico Corporate Services Limited. All rights reserved.",
+};
+
+export const ARCHIVE_STATS = [
+  { label: "Cumulative Years Of Experience", value: "75+", sub: "Combined Leadership Expertise" },
+  { label: "Number of Assignments", value: "300+", sub: "Completed Mandates" },
+  { label: "Sectors Served", value: "20+", sub: "Diverse Industries" },
+  { label: "Team Strength", value: "25+", sub: "Finance & Legal Professionals" },
+];
+
+export const NAV_ITEMS: NavItem[] = [
+  { label: "Home", href: "#top" },
+  {
+    label: "About Us",
+    href: "#about",
+    children: [
+      { label: "Introduction", href: "#about" },
+      { label: "Team", href: "#team" },
+    ],
+  },
+  {
+    label: "Services",
+    href: "#services",
+    children: [
+      { label: "IPO / Rights Issue / FPO", href: "#services" },
+      { label: "Corporate Valuations", href: "#services" },
+      { label: "Mergers – Amalgamations", href: "#services" },
+      { label: "Corporate Advisory", href: "#services" },
+      { label: "Open Offers / Buy Backs / Delisting", href: "#services" },
+      { label: "QIB Placement", href: "#services" },
+      { label: "Capital Market Services", href: "#services" },
+      { label: "ESOP Advisory & Management", href: "#services" },
+      { label: "Secretarial Compliances", href: "#services" },
+    ],
+  },
+  {
+    label: "Investors",
+    href: "#top",
+    children: [
+      { label: "Code and Policies", href: "#top" },
+      { label: "Corporate Governance", href: "#top" },
+      { label: "Investor Relations", href: "#top" },
+      { label: "Board Meeting Intimation", href: "#top" },
+      { label: "Board Meeting Outcome", href: "#top" },
+      { label: "Investor Grievance", href: "#top" },
+      { label: "Annual Reports", href: "#top" },
+      { label: "Shareholding Pattern", href: "#top" },
+      { label: "Prospectus", href: "#top" },
+      { label: "Track Record", href: "#top" },
+      { label: "Right Issue", href: "#top" },
+      { label: "Preferential Issue", href: "#top" },
+      { label: "Secretarial Reports", href: "#top" },
+      { label: "Annual Return", href: "#top" },
+    ],
+  },
+  {
+    label: "Offer Documents",
+    href: "#top",
+    children: [
+      { label: "Take Over or Open Offers", href: "#top" },
+      { label: "Public Issue", href: "#top" },
+    ],
+  },
+  {
+    label: "Knowledge Hub",
+    href: "#top",
+    children: [
+      { label: "Regulatory Updates", href: "#top" },
+      { label: "Articles", href: "#top" },
+      { label: "Presentations", href: "#top" },
+      { label: "Publications", href: "#top" },
+      { label: "Webinars", href: "#top" },
+      { label: "Newsletters", href: "#top" },
+    ],
+  },
+  { label: "Careers", href: "#contact" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const SERVICES: ServiceItem[] = [
+  {
+    id: "ipo-rights-issue-fpo",
+    title: "IPO / Rights Issue / FPO",
+    category: "Issue Management",
+    description:
+      "The Company is planning to focus in a big way on these activities and will be assisting SMEs and enterprises in accessing public capital markets.",
+    href: "/services/ipo-rights-issue-fpo",
+    iconName: "Landmark",
+  },
+  {
+    id: "corporate-valuations",
+    title: "Corporate Valuations",
+    category: "Valuation Advisory",
+    description:
+      "Knowing what a business is worth and what determines its value is a prerequisite for intelligent decision making and regulatory compliance.",
+    href: "/services/corporate-valuations",
+    iconName: "Scale",
+  },
+  {
+    id: "mergers-amalgamations",
+    title: "Mergers – Amalgamations",
+    category: "Restructuring",
+    description:
+      "These tools are more common in developing countries like India. Amalgamation and merger structuring for strategic growth and consolidation.",
+    href: "/services/mergers-amalgamations",
+    iconName: "GitMerge",
+  },
+  {
+    id: "corporate-advisory",
+    title: "Corporate Advisory",
+    category: "Strategic Finance",
+    description:
+      "We understand the dynamic flows that shape the needs and policies of the corporate world, delivering tailored financial advisory.",
+    href: "/services/corporate-advisory",
+    iconName: "Briefcase",
+  },
+  {
+    id: "open-offers-buy-backs-delisting",
+    title: "Open Offers / Buy Backs / Delisting",
+    category: "Takeover & Exit",
+    description:
+      "The focus of the Company on these activities is more with a view to serve our existing and listed corporate clientele with end-to-end execution.",
+    href: "/services/open-offers-buy-backs-delisting",
+    iconName: "ShieldCheck",
+  },
+  {
+    id: "qib-placement",
+    title: "QIB Placement",
+    category: "Institutional Capital",
+    description:
+      "GCSL foresees big opportunity in this area and looks at it as more competitive vis-à-vis traditional institutional fund-raising.",
+    href: "/services/qib-placement",
+    iconName: "Building2",
+  },
+  {
+    id: "capital-market-services",
+    title: "Capital Market Services",
+    category: "Market Access",
+    description:
+      "Our excellently positioned Team assists the listed companies in planning and executing capital market transactions and compliances.",
+    href: "/services/capital-market-services",
+    iconName: "TrendingUp",
+  },
+  {
+    id: "esop-advisory-management",
+    title: "ESOP Advisory & Management",
+    category: "Equity Incentives",
+    description:
+      "Galactico Corporate Services Limited is the destination for all your ESOP related needs, from structuring to regulatory administration.",
+    href: "/services/esop-advisory-management",
+    iconName: "Award",
+  },
+  {
+    id: "secretarial-compliances",
+    title: "Secretarial Compliances",
+    category: "Governance",
+    description:
+      "We strive to cater to client’s need for any venture in the most suitable manner. We shall take care of statutory and secretarial governance.",
+    href: "/services/secretarial-compliances",
+    iconName: "FileCheck2",
+  },
+];
+
+export const TEAM_LEADERSHIP: TeamMember[] = [
+  {
+    name: "Vipul Lathi",
+    role: "Chairman and Director",
+    image: "/images/vipul-lathi.jpg",
+    initials: "VL",
+    bio: "A Qualified Chartered Accountant by profession with vast experience of more than 10 years in handling IPOs, Rights Issues, and Private Placements. He holds Masters in Law and Masters in Construction Management, with deep expertise in Merchant Banking, Debt Structuring, Debt Syndication, Valuations, Due Diligence, Takeovers, Buybacks, and Mergers & Demergers.",
+  },
+  {
+    name: "Ankur Shah",
+    role: "Director",
+    initials: "AS",
+    bio: "An Associate Member of ICAI and a Member of ICSI with over 7 years of post-qualification experience across diverse verticals, serving clients from global MNCs to SMEs across India, Singapore, Dubai, and Hong Kong in equity/debt fundraising and trade finance.",
+  },
+  {
+    name: "Rahul Dungarwal",
+    role: "Director — Business Development",
+    initials: "RD",
+    bio: "A practicing Chartered Accountant with 9 years of diversified experience in Municipal Council Audits, Corporate Financial Advisory, Project Financing, Trade Credit Finance, Ind AS Implementation, and M&A/IPO transaction execution.",
+  },
+];
+
+export const ADDITIONAL_TEAM = ["Ajinkya Joglekar", "Krishna Jajoo"];
+
+export const CLIENTS = [
+  "Atal Realtech Private Limited",
+  "Poddar Housing and Development Limited",
+  "Precision Automation and Robotics India Limited",
+  "CMA CGM Logistics India Private Limited",
+  "Charcoal Eats Food-tech Private Limited",
+  "Ceinsys Tech Limited",
+  "Phoenix Group (Phoenix Mills)",
+  "Shreenath Constrowell",
+  "Satyasai Pressure Vessels Limited",
+  "Diginotice",
+  "Hector Beverages Private Limited",
+  "Inventurus Knowledge Solutions Private Limited",
+  "Jaikumar Constructions Limited",
+  "MHG Technologies Private Limited",
+  "Parthiv Capital Advisory Private Limited",
+  "Saar Loha Advanced Materials Private Limited",
+  "Pensieve Health Private Limited",
+  "IDFC First Bank",
+  "IDFC First Bharat",
+];
+
+export const REGULATORY_LINKS = [
+  { name: "SEBI", fullName: "Securities and Exchange Board of India", href: "https://www.sebi.gov.in/" },
+  { name: "BSE", fullName: "Bombay Stock Exchange", href: "https://www.bseindia.com/" },
+  { name: "BSE Startup", fullName: "BSE Startups Platform", href: "https://www.bsestartups.com/" },
+  { name: "NSE", fullName: "National Stock Exchange", href: "https://www.nseindia.com/" },
+  { name: "MCA", fullName: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in/" },
+];
+
+export const QUICK_LINKS = [
+  { label: "Home", href: "#top" },
+  { label: "About Us", href: "#about" },
+  { label: "Services", href: "#services" },
+  { label: "Clients", href: "#clients" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const USEFUL_LINKS = [
+  { label: "BSE", href: "https://www.bseindia.com/" },
+  { label: "NSE", href: "https://www.nseindia.com/" },
+  { label: "SEBI", href: "https://www.sebi.gov.in/" },
+  { label: "MCA", href: "https://www.mca.gov.in/" },
+  { label: "Careers", href: "#contact" },
+];
