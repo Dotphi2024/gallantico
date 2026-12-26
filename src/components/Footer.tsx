@@ -5,7 +5,7 @@ import { COMPANY_INFO, QUICK_LINKS, USEFUL_LINKS } from "@/data/galactico";
 export function Footer() {
   return (
     <footer className="bg-white text-slate-600 border-t border-slate-200">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
@@ -94,9 +94,14 @@ export function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
             <p>{COMPANY_INFO.copyright}</p>
-            <p className="font-mono text-[11px] text-slate-500">
-              SEBI Registered Category I Merchant Banker
-            </p>
+            <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] text-slate-600">
+              <span className="rounded-md bg-slate-100 px-2.5 py-1">
+                SEBI: {COMPANY_INFO.sebiRegNo}
+              </span>
+              <span className="rounded-md bg-slate-100 px-2.5 py-1">
+                BSE: {COMPANY_INFO.bseCode}
+              </span>
+            </div>
           </div>
         </div>
       </div>

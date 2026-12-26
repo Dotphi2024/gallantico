@@ -5,66 +5,69 @@ export function TeamSection() {
   const [chairman, ...directors] = TEAM_LEADERSHIP;
 
   return (
-    <section id="team" className="py-20 sm:py-24 bg-slate-50">
+    <section id="team" className="py-12 sm:py-16 bg-slate-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12">
-          <div>
+        <div className="mb-8">
+          <div className="flex items-center gap-3">
+            <span className="h-1 w-8 rounded-full bg-[#c59b38]" />
             <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#9e7720] font-semibold">
               Leadership
             </p>
-            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-slate-950 tracking-tight">
-              Our Dedicated Team
-            </h2>
           </div>
+          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-slate-950 tracking-tight">
+            Our Dedicated Team
+          </h2>
         </div>
 
-        {/* Chairman Spotlight */}
-        <div className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm mb-8">
+        {/* Chairman Executive Spotlight (Dark Navy Contrast Card) */}
+        <div className="rounded-2xl border border-[#0b162c] bg-[#060d1a] text-white overflow-hidden shadow-xl mb-6">
           <div className="grid grid-cols-1 md:grid-cols-12 items-center">
-            <div className="md:col-span-4 relative h-80 md:h-96 bg-[#0b162c]">
+            <div className="md:col-span-4 relative h-72 md:h-96 bg-[#0b162c] overflow-hidden">
               {chairman.image && (
                 <Image
                   src={chairman.image}
                   alt={`${chairman.name} — ${chairman.role}`}
                   fill
-                  className="object-cover object-top"
+                  className="object-cover object-top hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
               )}
             </div>
 
-            <div className="md:col-span-8 p-8 sm:p-10 lg:p-12 space-y-5">
+            <div className="md:col-span-8 p-7 sm:p-10 space-y-4">
               <div>
-                <span className="inline-block rounded-full bg-amber-50 border border-amber-200/80 px-3 py-1 text-xs font-semibold text-[#9e7720]">
+                <span className="inline-block rounded-full bg-[#d9b55b]/15 border border-[#d9b55b]/40 px-3.5 py-1 text-xs font-semibold text-[#f0d48a]">
                   {chairman.role}
                 </span>
-                <h3 className="mt-3 font-serif text-2xl sm:text-3xl font-semibold text-slate-950">
+                <h3 className="mt-3 font-serif text-2xl sm:text-3xl font-semibold text-white">
                   {chairman.name}
                 </h3>
               </div>
 
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
+              <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
                 {chairman.bio}
               </p>
             </div>
           </div>
         </div>
 
-        {/* Directors Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {/* Directors Grid (Text-Only Executive Cards) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {directors.map((member) => (
             <div
               key={member.name}
-              className="rounded-2xl border border-slate-200 bg-white p-7 shadow-xs flex flex-col justify-between"
+              className="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm hover:border-[#c59b38] hover:shadow-lg transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="h-12 w-12 rounded-xl bg-[#0b162c] text-[#d9b55b] font-serif font-bold text-lg flex items-center justify-center shrink-0">
+                  <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-[#0b162c] to-[#1a2e55] text-[#d9b55b] font-serif font-bold text-lg flex items-center justify-center shrink-0 shadow-sm">
                     {member.initials}
                   </div>
                   <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#9e7720]">
+                      {member.role}
+                    </span>
                     <h3 className="text-lg font-semibold text-slate-950">{member.name}</h3>
-                    <p className="text-xs font-semibold text-[#9e7720]">{member.role}</p>
                   </div>
                 </div>
                 <p className="text-sm text-slate-600 leading-relaxed">{member.bio}</p>
@@ -74,13 +77,15 @@ export function TeamSection() {
         </div>
 
         {/* Key Team Members */}
-        <div className="mt-6 rounded-xl border border-slate-200 bg-white px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+        <div className="mt-5 rounded-xl border border-slate-200 bg-white px-6 py-4 flex flex-wrap items-center justify-between gap-4 shadow-xs">
           <div className="flex flex-wrap items-center gap-2 text-sm text-slate-600">
-            <span className="font-semibold text-slate-900">Key Team Members:</span>
+            <span className="font-semibold text-slate-950">Key Team Members:</span>
             {ADDITIONAL_TEAM.map((name, idx) => (
-              <span key={name}>
-                {name}
-                {idx < ADDITIONAL_TEAM.length - 1 ? " • " : ""}
+              <span key={name} className="inline-flex items-center">
+                <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-800">
+                  {name}
+                </span>
+                {idx < ADDITIONAL_TEAM.length - 1 ? <span className="mx-1" /> : null}
               </span>
             ))}
           </div>

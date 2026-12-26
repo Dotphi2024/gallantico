@@ -21,16 +21,24 @@ export function ContactAndNewsletter() {
   };
 
   return (
-    <section id="contact" className="py-20 sm:py-24 bg-[#060d1a] text-white relative overflow-hidden">
+    <section id="contact" className="py-12 sm:py-14 bg-[#060d1a] text-white relative overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-15"
+        style={{ backgroundImage: "url('/images/hero-bg.jpg')" }}
+      />
       <div className="absolute inset-0 bg-grid-navy opacity-60" />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Advisory Guidance & Newsletter */}
           <div className="lg:col-span-6 space-y-8">
             <div className="space-y-4">
-              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#d9b55b] font-semibold">
-                Advisory &amp; Updates
-              </p>
+              <div className="flex items-center gap-3">
+                <span className="h-1 w-8 rounded-full bg-[#d9b55b]" />
+                <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#d9b55b] font-semibold">
+                  Advisory &amp; Updates
+                </p>
+              </div>
               <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-white leading-tight">
                 {COMPANY_INFO.guidanceHeadline}
               </h2>
@@ -128,7 +136,8 @@ export function ContactAndNewsletter() {
 
           {/* Right Column: Request a Call Back Form */}
           <div className="lg:col-span-6">
-            <div className="rounded-2xl bg-white text-slate-900 p-7 sm:p-10 shadow-2xl">
+            <div className="relative overflow-hidden rounded-2xl bg-white text-slate-900 p-7 sm:p-10 shadow-2xl">
+              <div className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#0b162c] via-[#d9b55b] to-[#0b162c]" />
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#9e7720] font-semibold">
                 Speak With Our Advisors
               </p>

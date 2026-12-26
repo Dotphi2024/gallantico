@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ChevronDown, Menu, X } from "lucide-react";
-import { NAV_ITEMS } from "@/data/galactico";
+import { ChevronDown, Menu, ShieldCheck, X } from "lucide-react";
+import { COMPANY_INFO, NAV_ITEMS } from "@/data/galactico";
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -47,10 +47,10 @@ export function Navbar() {
                   onMouseEnter={() => hasChildren && setOpenDropdown(item.label)}
                   onMouseLeave={() => hasChildren && setOpenDropdown(null)}
                 >
-                  <span className="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-slate-700 rounded-md cursor-default">
+                  <span className="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-slate-700 group-hover:text-[#0b162c] rounded-md group-hover:bg-slate-100/70 transition-colors cursor-default">
                     <span>{item.label}</span>
                     {hasChildren && (
-                      <ChevronDown className="h-3.5 w-3.5 text-slate-400 transition-transform group-hover:rotate-180" />
+                      <ChevronDown className="h-3.5 w-3.5 text-slate-400 group-hover:text-[#9e7720] transition-transform group-hover:rotate-180" />
                     )}
                   </span>
 
@@ -73,13 +73,18 @@ export function Navbar() {
             })}
           </div>
 
-          {/* Mobile Toggle */}
-          <div className="flex items-center lg:hidden">
+          {/* Institutional Pill + Mobile Toggle */}
+          <div className="flex items-center gap-3">
+            <span className="hidden xl:inline-flex items-center gap-2 rounded-full border border-amber-200/80 bg-amber-50/80 px-3.5 py-1.5 text-[11px] font-mono font-semibold text-[#8c6816] select-none">
+              <ShieldCheck className="h-3.5 w-3.5 text-[#9e7720]" />
+              <span>SEBI: {COMPANY_INFO.sebiRegNo}</span>
+            </span>
+
             <button
               type="button"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100"
+              className="lg:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100"
             >
               {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
