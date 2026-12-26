@@ -73,17 +73,13 @@ export function Navbar() {
             })}
           </div>
 
-          {/* Primary Label + Mobile Toggle */}
-          <div className="flex items-center gap-3">
-            <span className="hidden sm:inline-flex items-center justify-center rounded-lg bg-[#0b162c] px-4 py-2.5 text-sm font-semibold text-white shadow-sm border border-white/10 select-none cursor-default">
-              Request a Call Back
-            </span>
-
+          {/* Mobile Toggle */}
+          <div className="flex items-center lg:hidden">
             <button
               type="button"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="lg:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100"
+              className="inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100"
             >
               {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>

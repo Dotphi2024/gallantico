@@ -240,26 +240,31 @@ export const TEAM_LEADERSHIP: TeamMember[] = [
 
 export const ADDITIONAL_TEAM = ["Ajinkya Joglekar", "Krishna Jajoo"];
 
-export const CLIENTS = [
-  "Atal Realtech Private Limited",
-  "Poddar Housing and Development Limited",
-  "Precision Automation and Robotics India Limited",
-  "CMA CGM Logistics India Private Limited",
-  "Charcoal Eats Food-tech Private Limited",
-  "Ceinsys Tech Limited",
-  "Phoenix Group (Phoenix Mills)",
-  "Shreenath Constrowell",
-  "Satyasai Pressure Vessels Limited",
-  "Diginotice",
-  "Hector Beverages Private Limited",
-  "Inventurus Knowledge Solutions Private Limited",
-  "Jaikumar Constructions Limited",
-  "MHG Technologies Private Limited",
-  "Parthiv Capital Advisory Private Limited",
-  "Saar Loha Advanced Materials Private Limited",
-  "Pensieve Health Private Limited",
-  "IDFC First Bank",
-  "IDFC First Bharat",
+export interface ClientItem {
+  name: string;
+  logo: string;
+}
+
+export const CLIENTS: ClientItem[] = [
+  { name: "Atal Realtech Private Limited", logo: "/images/clients/1.-Atal-Realtech.png" },
+  { name: "Poddar Housing and Development Limited", logo: "/images/clients/Poddar.png" },
+  { name: "Precision Automation and Robotics India Limited", logo: "/images/clients/5.-Pari.png" },
+  { name: "CMA CGM Logistics India Private Limited", logo: "/images/clients/4.-CMA.png" },
+  { name: "Charcoal Eats Food-tech Private Limited", logo: "/images/clients/3.-Charcoal.png" },
+  { name: "Ceinsys Tech Limited", logo: "/images/clients/2.-Ceinsys.png" },
+  { name: "Phoenix Group (Phoenix Mills)", logo: "/images/clients/Untitled-1.png" },
+  { name: "Shreenath Constrowell", logo: "/images/clients/Shrees.png" },
+  { name: "Satyasai Pressure Vessels Limited", logo: "/images/clients/Satyasai.png" },
+  { name: "Diginotice", logo: "/images/clients/Untitled-4.png" },
+  { name: "Hector Beverages Private Limited", logo: "/images/clients/Paperboat.png" },
+  { name: "Inventurus Knowledge Solutions Private Limited", logo: "/images/clients/IKS.png" },
+  { name: "Jaikumar Constructions Limited", logo: "/images/clients/Parksyde.png" },
+  { name: "MHG Technologies Private Limited", logo: "/images/clients/MHG.png" },
+  { name: "Parthiv Capital Advisory Private Limited", logo: "/images/clients/Parthiv-Capital.png" },
+  { name: "Saar Loha Advanced Materials Private Limited", logo: "/images/clients/Start-Loha.png" },
+  { name: "Pensieve Health Private Limited", logo: "/images/clients/Weikfield.png" },
+  { name: "IDFC First Bank", logo: "/images/clients/IDFC.jpg" },
+  { name: "IDFC First Bharat", logo: "/images/clients/Untitled-37.jpg" },
 ];
 
 export const REGULATORY_LINKS = [
