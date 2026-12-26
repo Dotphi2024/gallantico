@@ -27,32 +27,27 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden py-12 sm:py-16 bg-[#060d1a] text-white border-y border-white/10"
+      className="py-12 sm:py-16 bg-white text-slate-950 border-y border-slate-200"
     >
-      <div className="absolute inset-0 bg-grid-navy opacity-70" />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-96 w-96 rounded-full bg-[#d9b55b]/10 blur-3xl"
-      />
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-2xl mb-10">
           <div className="flex items-center gap-3">
-            <span className="h-1 w-8 rounded-full bg-[#d9b55b]" />
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#d9b55b] font-semibold">
+            <span className="h-1 w-8 rounded-full bg-[#c59b38]" />
+            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#9e7720] font-semibold">
               What We Do
             </p>
           </div>
-          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-white tracking-tight">
+          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-slate-950 tracking-tight">
             Our Dedicated Services
           </h2>
-          <p className="mt-2.5 text-base text-slate-300">
+          <p className="mt-2.5 text-base text-slate-600">
             Comprehensive SEBI Category I Merchant Banking, Valuation, and Corporate
             Advisory solutions structured for every stage of your enterprise lifecycle.
           </p>
         </div>
 
-        {/* 9-Service Grid */}
+        {/* 9-Service Architectural Card Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {SERVICES.map((service, index) => {
             const Icon = ICON_MAP[service.iconName];
@@ -61,31 +56,39 @@ export function ServicesSection() {
             return (
               <div
                 key={service.id}
-                className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-[#c59b38] hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-900/8 transition-all duration-200"
+                className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200 bg-white shadow-xs hover:border-[#c59b38] hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-900/8 transition-all duration-200"
               >
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#0b162c] via-[#d9b55b] to-[#0b162c] opacity-0 group-hover:opacity-100 transition-opacity" />
+                {/* Left Vertical Accent Bar */}
+                <div className="absolute inset-y-0 left-0 w-1 bg-[#0b162c] group-hover:bg-[#d9b55b] transition-colors" />
 
-                <div>
-                  <div className="flex items-center justify-between gap-3 mb-4">
-                    <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-[#0b162c] to-[#1a2e55] text-[#d9b55b] flex items-center justify-center group-hover:from-[#c59b38] group-hover:to-[#e4c472] group-hover:text-slate-950 transition-all shadow-sm">
+                <div className="p-6 pl-7">
+                  <div className="flex items-start gap-4">
+                    <div className="h-12 w-12 shrink-0 rounded-xl bg-amber-50 border border-amber-200/70 text-[#9e7720] flex items-center justify-center group-hover:bg-[#0b162c] group-hover:text-[#d9b55b] group-hover:border-[#0b162c] transition-colors">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <div className="flex items-center gap-2">
-                      <span className="rounded-full bg-amber-50 border border-amber-200/70 px-3 py-1 text-[11px] font-mono font-medium text-[#8c6816]">
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-mono uppercase tracking-wider text-[#9e7720] font-semibold">
                         {service.category}
-                      </span>
-                      <span className="font-mono text-xs font-bold text-slate-300">
-                        {num}
-                      </span>
+                      </p>
+                      <h3 className="mt-1 text-lg font-semibold text-slate-950 leading-snug">
+                        {service.title}
+                      </h3>
                     </div>
                   </div>
 
-                  <h3 className="text-lg font-semibold text-slate-950 group-hover:text-[#0b162c]">
-                    {service.title}
-                  </h3>
-                  <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  <p className="mt-4 text-sm text-slate-600 leading-relaxed">
                     {service.description}
                   </p>
+                </div>
+
+                {/* Subtle Card Footer Strip */}
+                <div className="px-6 pl-7 py-3 bg-slate-50/80 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                  <span className="uppercase tracking-wider group-hover:text-slate-600 transition-colors">
+                    SEBI Category I Practice
+                  </span>
+                  <span className="font-bold text-slate-400 group-hover:text-[#9e7720] transition-colors">
+                    {num}
+                  </span>
                 </div>
               </div>
             );
