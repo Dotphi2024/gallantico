@@ -29,7 +29,7 @@ const DEMO_TEAM_MEMBERS: DemoTeamMember[] = [
   {
     name: "Mr. Sandeep Palwe",
     role: "Director",
-    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.07-PM-ro2ki6dotifw20j6gndedox2kp50sbcumg9l0n7sm8.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.17.43-PM-ro2k11rka6zshteuh8u4y0iovxk8ivcxlob274m200.jpeg",
     bio: [
       "Mr. Sandeep Palwe is a Director of our company. He has completed Bachelor of Science from University of Pune. He has vast business experience. He has been the main guiding force behind the growth and business strategy of our company. His functional responsibility is developing industry networks for further business development, and he has been instrumental in the consistent growth of our Company’s performance.",
     ],
@@ -37,7 +37,7 @@ const DEMO_TEAM_MEMBERS: DemoTeamMember[] = [
   {
     name: "Mrs. Charushila Lathi",
     role: "Executive Non-Independent Director",
-    image: "/images/team/WhatsApp-Image-2026-06-11-at-2.11.18-PM-rossecoxvyqmqefk3rlzpwvmqx6hqsapspcyd8gzhc.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.07-PM-ro2ki6dotifw20j6gndedox2kp50sbcumg9l0n7sm8.jpeg",
     bio: [
       "Mrs. Charushila Lathi is Executive Non-Independent Director of our Company. She has completed Master of Business Administration in Marketing from Sapkal Knowledge Hub and Bachelor of Technology in Biotechnology from Padmashree Dr. D. Y. Patil University. She has been a part of project of Understanding Retail Store Operations with Big Bazar and works in Executive Public Relations.",
     ],
@@ -55,7 +55,7 @@ const DEMO_TEAM_MEMBERS: DemoTeamMember[] = [
   {
     name: "Pooja Rathi",
     role: "Company Secretary and Compliance Officer",
-    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.17.43-PM-ro2k11rka6zshteuh8u4y0iovxk8ivcxlob274m200.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.06-PM-ro2kcvkga56ol68ceuw4tj2hzh9idrbc87u0lh2ppc.jpeg",
     bio: [
       "Pooja Rathi, aged 38, is a Commerce graduate (B.Com) and a Postgraduate in Economics (M.A.) from Nagpur University. She has also completed the Company Secretary program from the Institute of Company Secretaries of India (ICSI).",
       "With over 10 years of professional experience as a Company Secretary, she has developed strong expertise in secretarial compliance, corporate governance, and due diligence.",
@@ -64,12 +64,12 @@ const DEMO_TEAM_MEMBERS: DemoTeamMember[] = [
   {
     name: "Rohit Joisar",
     role: "Leadership & Advisory Team",
-    image: "/images/team/WhatsApp-Image-2023-11-16-at-11.11.42-AM-768x618.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-06-11-at-2.11.18-PM-rossecoxvyqmqefk3rlzpwvmqx6hqsapspcyd8gzhc.jpeg",
   },
   {
     name: "Laxmikant Bhakre",
     role: "Leadership & Advisory Team",
-    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.06-PM-ro2kcvkga56ol68ceuw4tj2hzh9idrbc87u0lh2ppc.jpeg",
+    image: "/images/team/WhatsApp-Image-2023-11-16-at-11.11.42-AM-768x618.jpeg",
   },
   {
     name: "Vignesh Palkar",

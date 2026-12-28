@@ -231,14 +231,14 @@ export const TEAM_LEADERSHIP: TeamMember[] = [
   {
     name: "Mr. Sandeep Palwe",
     role: "Director",
-    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.07-PM-ro2ki6dotifw20j6gndedox2kp50sbcumg9l0n7sm8.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.17.43-PM-ro2k11rka6zshteuh8u4y0iovxk8ivcxlob274m200.jpeg",
     initials: "SP",
     bio: "Mr. Sandeep Palwe is a Director of our company. He has completed Bachelor of Science from University of Pune. He has vast business experience and has been the main guiding force behind the growth, industry network development, and business strategy of our company.",
   },
   {
     name: "Mrs. Charushila Lathi",
     role: "Executive Non-Independent Director",
-    image: "/images/team/WhatsApp-Image-2026-06-11-at-2.11.18-PM-rossecoxvyqmqefk3rlzpwvmqx6hqsapspcyd8gzhc.jpeg",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.07-PM-ro2ki6dotifw20j6gndedox2kp50sbcumg9l0n7sm8.jpeg",
     initials: "CL",
     bio: "Mrs. Charushila Lathi is Executive Non-Independent Director of our Company. She holds an MBA in Marketing from Sapkal Knowledge Hub and a B.Tech in Biotechnology from Padmashree Dr. D. Y. Patil University, bringing experience in retail operations and executive public relations.",
   },
