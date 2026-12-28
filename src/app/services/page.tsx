@@ -1,7 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
 import { ServicesSection } from "@/components/ServicesSection";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 
@@ -17,7 +16,6 @@ export default function ServicesPage() {
           breadcrumb="Services"
         />
         <ServicesSection />
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

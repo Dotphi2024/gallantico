@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUpRight, FileCheck2 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 import { INNER_PAGES } from "@/data/innerPages";
@@ -72,8 +71,6 @@ export default function OfferDocumentsPage() {
             })}
           </div>
         </section>
-
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

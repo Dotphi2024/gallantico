@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 import { COMPANY_INFO, SERVICES } from "@/data/galactico";
@@ -154,8 +153,6 @@ export default async function ServiceDetailPage({
             </div>
           </div>
         </section>
-
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

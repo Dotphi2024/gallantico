@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 
@@ -162,8 +161,6 @@ export default function TeamPage() {
             </div>
           </div>
         </section>
-
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

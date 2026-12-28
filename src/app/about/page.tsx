@@ -11,7 +11,6 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
 import { TrackRecordSection } from "@/components/TrackRecordSection";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 import { COMPANY_INFO } from "@/data/galactico";
@@ -193,7 +192,6 @@ export default function AboutPage() {
         </section>
 
         <TrackRecordSection />
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

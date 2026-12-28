@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 
@@ -75,8 +74,6 @@ export default function KnowledgeHubPage() {
             ))}
           </div>
         </section>
-
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

@@ -4,7 +4,6 @@ import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PageBanner } from "@/components/PageBanner";
 import { InnerPageContent } from "@/components/InnerPageContent";
-import { ContactAndNewsletter } from "@/components/ContactAndNewsletter";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 import { INNER_PAGES } from "@/data/innerPages";
@@ -55,7 +54,6 @@ export default async function OfferDocumentDetailPage({
         </div>
 
         <InnerPageContent page={pageData} />
-        <ContactAndNewsletter />
       </main>
       <Footer />
       <BackToTop />

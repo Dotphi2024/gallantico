@@ -111,24 +111,6 @@ export function Footer() {
             </div>
           </div>
         </div>
-
-        {/* Regulatory Disclaimer */}
-        <div className="mt-12 pt-8 border-t border-slate-200 space-y-4">
-          <p className="text-xs text-slate-500 leading-relaxed">
-            <strong className="text-slate-700">Disclaimer:</strong> {COMPANY_INFO.disclaimer}
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-            <p>{COMPANY_INFO.copyright}</p>
-            <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] text-slate-600">
-              <span className="rounded-md bg-slate-100 px-2.5 py-1">
-                SEBI: {COMPANY_INFO.sebiRegNo}
-              </span>
-              <span className="rounded-md bg-slate-100 px-2.5 py-1">
-                BSE: {COMPANY_INFO.bseCode}
-              </span>
-            </div>
-          </div>
-        </div>
       </div>
     </footer>
   );
