@@ -1,4 +1,6 @@
+import Link from "next/link";
 import {
+  ArrowUpRight,
   Award,
   Briefcase,
   Building2,
@@ -54,8 +56,9 @@ export function ServicesSection() {
             const num = String(index + 1).padStart(2, "0");
 
             return (
-              <div
+              <Link
                 key={service.id}
+                href={service.href}
                 className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200 bg-white shadow-xs hover:border-[#c59b38] hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-900/8 transition-all duration-200"
               >
                 {/* Left Vertical Accent Bar */}
@@ -83,14 +86,15 @@ export function ServicesSection() {
 
                 {/* Subtle Card Footer Strip */}
                 <div className="px-6 pl-7 py-3 bg-slate-50/80 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono text-slate-400">
-                  <span className="uppercase tracking-wider group-hover:text-slate-600 transition-colors">
-                    SEBI Category I Practice
+                  <span className="uppercase tracking-wider group-hover:text-[#9e7720] transition-colors inline-flex items-center gap-1 font-semibold">
+                    <span>Read More</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
                   </span>
                   <span className="font-bold text-slate-400 group-hover:text-[#9e7720] transition-colors">
                     {num}
                   </span>
                 </div>
-              </div>
+              </Link>
             );
           })}
         </div>

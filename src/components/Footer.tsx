@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { COMPANY_INFO, QUICK_LINKS, USEFUL_LINKS } from "@/data/galactico";
 
@@ -43,7 +44,12 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm">
               {QUICK_LINKS.map((link) => (
                 <li key={link.label}>
-                  <span className="text-slate-600">{link.label}</span>
+                  <Link
+                    href={link.href}
+                    className="text-slate-600 hover:text-[#9e7720] transition-colors"
+                  >
+                    {link.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -55,11 +61,30 @@ export function Footer() {
               Useful Links
             </h4>
             <ul className="space-y-2.5 text-sm">
-              {USEFUL_LINKS.map((link) => (
-                <li key={link.label}>
-                  <span className="text-slate-600">{link.label}</span>
-                </li>
-              ))}
+              {USEFUL_LINKS.map((link) => {
+                const isExternal = link.href.startsWith("http");
+                return (
+                  <li key={link.label}>
+                    {isExternal ? (
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-600 hover:text-[#9e7720] transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        className="text-slate-600 hover:text-[#9e7720] transition-colors"
+                      >
+                        {link.label}
+                      </Link>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </div>
 
