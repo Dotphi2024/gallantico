@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { ADDITIONAL_TEAM, TEAM_LEADERSHIP } from "@/data/galactico";
 
 export function TeamSection() {
@@ -7,16 +9,25 @@ export function TeamSection() {
   return (
     <section id="team" className="py-12 sm:py-16 bg-slate-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8">
-          <div className="flex items-center gap-3">
-            <span className="h-1 w-8 rounded-full bg-[#c59b38]" />
-            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#9e7720] font-semibold">
-              Leadership
-            </p>
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="h-1 w-8 rounded-full bg-[#c59b38]" />
+              <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#9e7720] font-semibold">
+                Leadership
+              </p>
+            </div>
+            <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-slate-950 tracking-tight">
+              Our Dedicated Team
+            </h2>
           </div>
-          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-slate-950 tracking-tight">
-            Our Dedicated Team
-          </h2>
+          <Link
+            href="/team"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#0b162c] hover:text-[#9e7720] transition-colors"
+          >
+            <span>View Full Team (10 Members)</span>
+            <ArrowUpRight className="h-4 w-4" />
+          </Link>
         </div>
 
         {/* Chairman Executive Spotlight (Dark Navy Contrast Card) */}
@@ -51,26 +62,31 @@ export function TeamSection() {
           </div>
         </div>
 
-        {/* Directors Grid (Text-Only Executive Cards) */}
+        {/* Directors Grid with Real /demo/ Portraits */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {directors.map((member) => (
             <div
               key={member.name}
-              className="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm hover:border-[#c59b38] hover:shadow-lg transition-all flex flex-col justify-between"
+              className="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:border-[#c59b38] hover:shadow-lg transition-all flex flex-col sm:flex-row"
             >
-              <div>
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-[#0b162c] to-[#1a2e55] text-[#d9b55b] font-serif font-bold text-lg flex items-center justify-center shrink-0 shadow-sm">
-                    {member.initials}
-                  </div>
-                  <div>
-                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#9e7720]">
-                      {member.role}
-                    </span>
-                    <h3 className="text-lg font-semibold text-slate-950">{member.name}</h3>
-                  </div>
+              {member.image && (
+                <div className="relative h-56 sm:h-auto sm:w-44 shrink-0 bg-[#0b162c] overflow-hidden">
+                  <Image
+                    src={member.image}
+                    alt={`${member.name} — ${member.role}`}
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 640px) 100vw, 176px"
+                  />
                 </div>
-                <p className="text-sm text-slate-600 leading-relaxed">{member.bio}</p>
+              )}
+
+              <div className="p-6 flex flex-col justify-center">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#9e7720]">
+                  {member.role}
+                </span>
+                <h3 className="mt-1 text-lg font-semibold text-slate-950">{member.name}</h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">{member.bio}</p>
               </div>
             </div>
           ))}

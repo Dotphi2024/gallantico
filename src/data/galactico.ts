@@ -223,26 +223,36 @@ export const SERVICES: ServiceItem[] = [
 export const TEAM_LEADERSHIP: TeamMember[] = [
   {
     name: "Vipul Lathi",
-    role: "Chairman and Director",
+    role: "Chairman, Managing Director & CFO",
     image: "/images/vipul-lathi.jpg",
     initials: "VL",
     bio: "A Qualified Chartered Accountant by profession with vast experience of more than 10 years in handling IPOs, Rights Issues, and Private Placements. He holds Masters in Law and Masters in Construction Management, with deep expertise in Merchant Banking, Debt Structuring, Debt Syndication, Valuations, Due Diligence, Takeovers, Buybacks, and Mergers & Demergers.",
   },
   {
-    name: "Ankur Shah",
+    name: "Mr. Sandeep Palwe",
     role: "Director",
-    initials: "AS",
-    bio: "An Associate Member of ICAI and a Member of ICSI with over 7 years of post-qualification experience across diverse verticals, serving clients from global MNCs to SMEs across India, Singapore, Dubai, and Hong Kong in equity/debt fundraising and trade finance.",
+    image: "/images/team/WhatsApp-Image-2026-05-27-at-2.26.07-PM-ro2ki6dotifw20j6gndedox2kp50sbcumg9l0n7sm8.jpeg",
+    initials: "SP",
+    bio: "Mr. Sandeep Palwe is a Director of our company. He has completed Bachelor of Science from University of Pune. He has vast business experience and has been the main guiding force behind the growth, industry network development, and business strategy of our company.",
   },
   {
-    name: "Rahul Dungarwal",
-    role: "Director — Business Development",
-    initials: "RD",
-    bio: "A practicing Chartered Accountant with 9 years of diversified experience in Municipal Council Audits, Corporate Financial Advisory, Project Financing, Trade Credit Finance, Ind AS Implementation, and M&A/IPO transaction execution.",
+    name: "Mrs. Charushila Lathi",
+    role: "Executive Non-Independent Director",
+    image: "/images/team/WhatsApp-Image-2026-06-11-at-2.11.18-PM-rossecoxvyqmqefk3rlzpwvmqx6hqsapspcyd8gzhc.jpeg",
+    initials: "CL",
+    bio: "Mrs. Charushila Lathi is Executive Non-Independent Director of our Company. She holds an MBA in Marketing from Sapkal Knowledge Hub and a B.Tech in Biotechnology from Padmashree Dr. D. Y. Patil University, bringing experience in retail operations and executive public relations.",
   },
 ];
 
-export const ADDITIONAL_TEAM = ["Ajinkya Joglekar", "Krishna Jajoo"];
+export const ADDITIONAL_TEAM = [
+  "Vishal Sancheti (CEO)",
+  "Krishna Rathi (Independent Director)",
+  "Nilam Ghundiyal (Independent Director)",
+  "Pooja Rathi (Company Secretary & Compliance Officer)",
+  "Rohit Joisar",
+  "Laxmikant Bhakre",
+  "Vignesh Palkar",
+];
 
 export interface ClientItem {
   name: string;

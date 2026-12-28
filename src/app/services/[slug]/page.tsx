@@ -58,34 +58,42 @@ export default async function ServiceDetailPage({
                   </h2>
                   {pageData?.blocks?.length ? (
                     <div className="space-y-3.5">
-                      {pageData.blocks.map((b, i) => {
-                        if (b.tag === "h1" || b.tag === "h2" || b.tag === "h3") {
+                      {pageData.blocks
+                        .filter(
+                          (b) =>
+                            b.text.toLowerCase().trim() !== service.title.toLowerCase().trim()
+                        )
+                        .map((b, i) => {
+                          if (b.tag === "h1" || b.tag === "h2" || b.tag === "h3") {
+                            return (
+                              <h3
+                                key={i}
+                                className="font-serif text-xl font-semibold text-slate-950 pt-2"
+                              >
+                                {b.text}
+                              </h3>
+                            );
+                          }
+                          if (b.tag === "li") {
+                            return (
+                              <div
+                                key={i}
+                                className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700"
+                              >
+                                <CheckCircle2 className="h-4 w-4 text-[#9e7720] shrink-0 mt-1" />
+                                <span>{b.text}</span>
+                              </div>
+                            );
+                          }
                           return (
-                            <h3
+                            <p
                               key={i}
-                              className="font-serif text-xl font-semibold text-slate-950 pt-2"
+                              className="text-sm sm:text-base text-slate-600 leading-relaxed"
                             >
                               {b.text}
-                            </h3>
+                            </p>
                           );
-                        }
-                        if (b.tag === "li") {
-                          return (
-                            <div
-                              key={i}
-                              className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700"
-                            >
-                              <CheckCircle2 className="h-4 w-4 text-[#9e7720] shrink-0 mt-1" />
-                              <span>{b.text}</span>
-                            </div>
-                          );
-                        }
-                        return (
-                          <p key={i} className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                            {b.text}
-                          </p>
-                        );
-                      })}
+                        })}
                     </div>
                   ) : (
                     <p className="text-base text-slate-700 leading-relaxed">
